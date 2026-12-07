@@ -1,0 +1,21 @@
+{
+  "semilla": 20241231,
+  "n_clientes": 10000,
+  "fecha_corte": "2024-12-31",
+  "forma_k": 0.85,
+  "lambda_0": 0.026,
+  "betas": {
+    "nomina": -0.7,
+    "productos": -0.3,
+    "sesiones_app": -0.035,
+    "reclamaciones": 0.3,
+    "comisiones": 0.0004,
+    "edad": -0.012,
+    "log_saldo": -0.15,
+    "tarjeta": -0.25,
+    "region_Norte": 0.05,
+    "region_Occidente": 0.0,
+    "region_Sur": 0.15
+  },
+  "beta_inactivo_app": 0.35
+}

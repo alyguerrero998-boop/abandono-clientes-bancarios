@@ -1,0 +1,376 @@
+{
+  "n_clientes": 10000,
+  "n_abandonos": 3886,
+  "n_censurados": 6114,
+  "supervivencia": {
+    "12": {
+      "todos": 0.8362999999999999,
+      "nomina": 0.9024294670846394,
+      "sin_nomina": 0.7673611111111112
+    },
+    "24": {
+      "todos": 0.7376970097003317,
+      "nomina": 0.8413402921029287,
+      "sin_nomina": 0.6295489630615152
+    },
+    "36": {
+      "todos": 0.6541352288838178,
+      "nomina": 0.7818433988837614,
+      "sin_nomina": 0.5203070878661069
+    },
+    "48": {
+      "todos": 0.5881784769380292,
+      "nomina": 0.7355658321830834,
+      "sin_nomina": 0.43262462449169575
+    },
+    "60": {
+      "todos": 0.5440483786800449,
+      "nomina": 0.7033034170580432,
+      "sin_nomina": 0.37523800032471105
+    }
+  },
+  "q_x_anual_aprox": {
+    "0": 0.16370000000000007,
+    "1": 0.11790385065128328,
+    "2": 0.1132738505344606,
+    "3": 0.10083045375546251,
+    "4": 0.07502841397345772
+  },
+  "weibull": {
+    "convergio": true,
+    "k": 0.8401468125026805,
+    "k_IC95": [
+      0.8128580173542653,
+      0.86835173116191
+    ],
+    "n_ajuste": 7000,
+    "eventos_ajuste": 2757,
+    "verdaderos_dentro_IC95": 10,
+    "max_dif_vs_tabla_de_vida_60m": 0.009848699994536525
+  },
+  "prediccion": {
+    "activos_al_corte_total": 6833,
+    "activos_ajuste": 4773,
+    "activos_prueba": 2060,
+    "tasa_abandono_12m_prueba": 0.09174757281553399,
+    "eventos_prueba": 189,
+    "tasa_abandono_12m_ajuste": 0.1110412738319715,
+    "media_p12_weibull": 0.1075325913436239,
+    "media_p12_logistica": 0.1098037588852417,
+    "media_p12_gbm": 0.10868747979410809
+  },
+  "metricas": [
+    {
+      "modelo": "Weibull (riesgos proporcionales)",
+      "AUC": 0.7045,
+      "AUC_IC95_inf": 0.6663,
+      "AUC_IC95_sup": 0.7433,
+      "PR_AUC": 0.2205,
+      "Brier": 0.0791,
+      "Lift_decil_superior": 2.6455
+    },
+    {
+      "modelo": "Regresión logística",
+      "AUC": 0.696,
+      "AUC_IC95_inf": 0.66,
+      "AUC_IC95_sup": 0.7332,
+      "PR_AUC": 0.2101,
+      "Brier": 0.0798,
+      "Lift_decil_superior": 2.5926
+    },
+    {
+      "modelo": "Gradient boosting",
+      "AUC": 0.697,
+      "AUC_IC95_inf": 0.659,
+      "AUC_IC95_sup": 0.7333,
+      "PR_AUC": 0.1922,
+      "Brier": 0.0798,
+      "Lift_decil_superior": 2.4339
+    },
+    {
+      "modelo": "Referencia: parámetros verdaderos",
+      "AUC": 0.7046,
+      "AUC_IC95_inf": 0.6628,
+      "AUC_IC95_sup": 0.7416,
+      "PR_AUC": 0.2089,
+      "Brier": 0.0792,
+      "Lift_decil_superior": 2.8571
+    }
+  ],
+  "valor_presente": {
+    "vpe_medio_estimado": 3906.7162817758663,
+    "vpe_total_estimado": 8047835.540458284,
+    "vpe_medio_verdadero": 3920.8025447232603,
+    "margen_mensual_medio": 142.78616990291263,
+    "meses_horizonte": 36
+  },
+  "politicas": [
+    {
+      "politica": "No contactar a nadie",
+      "contactados": 0,
+      "ganancia_neta_estimada": 0.0,
+      "ganancia_neta_verdadera": 0.0
+    },
+    {
+      "politica": "Contactar a todos",
+      "contactados": 2060,
+      "ganancia_neta_estimada": -64998.39,
+      "ganancia_neta_verdadera": -70202.31
+    },
+    {
+      "politica": "20 % de mayor riesgo (logistica)",
+      "contactados": 412,
+      "ganancia_neta_estimada": -1826.07,
+      "ganancia_neta_verdadera": -1722.06
+    },
+    {
+      "politica": "20 % de mayor riesgo (gradient boosting)",
+      "contactados": 412,
+      "ganancia_neta_estimada": 2050.18,
+      "ganancia_neta_verdadera": 2136.18
+    },
+    {
+      "politica": "20 % de mayor riesgo (Weibull)",
+      "contactados": 412,
+      "ganancia_neta_estimada": 963.72,
+      "ganancia_neta_verdadera": 836.86
+    },
+    {
+      "politica": "Ganancia esperada positiva (Weibull)",
+      "contactados": 397,
+      "ganancia_neta_estimada": 27088.97,
+      "ganancia_neta_verdadera": 25960.55
+    },
+    {
+      "politica": "Referencia: ganancia positiva con parametros verdaderos",
+      "contactados": 380,
+      "ganancia_neta_estimada": 26816.43,
+      "ganancia_neta_verdadera": 26207.33
+    }
+  ],
+  "sensibilidad": [
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.08,
+      "contactados": 416,
+      "ganancia_neta_estimada": 19171.900349337928,
+      "ganancia_neta_verdadera": 18358.705712464165
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.1,
+      "contactados": 392,
+      "ganancia_neta_estimada": 17675.210135316956,
+      "ganancia_neta_verdadera": 16899.548501654626
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.12,
+      "contactados": 363,
+      "ganancia_neta_estimada": 16321.413673779916,
+      "ganancia_neta_verdadera": 15614.896286072384
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.08,
+      "contactados": 140,
+      "ganancia_neta_estimada": 9211.584603403617,
+      "ganancia_neta_verdadera": 8824.239057216033
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.1,
+      "contactados": 131,
+      "ganancia_neta_estimada": 8464.8962328446,
+      "ganancia_neta_verdadera": 8083.730814393988
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.12,
+      "contactados": 120,
+      "ganancia_neta_estimada": 7803.920310224333,
+      "ganancia_neta_verdadera": 7471.918590869815
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.08,
+      "contactados": 38,
+      "ganancia_neta_estimada": 3637.9717493251583,
+      "ganancia_neta_verdadera": 3437.610530964701
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.1,
+      "contactados": 35,
+      "ganancia_neta_estimada": 3318.399971403096,
+      "ganancia_neta_verdadera": 3132.988645246105
+    },
+    {
+      "efectividad": 0.2,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.12,
+      "contactados": 32,
+      "ganancia_neta_estimada": 3032.680095226541,
+      "ganancia_neta_verdadera": 2860.872242095781
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.08,
+      "contactados": 890,
+      "ganancia_neta_estimada": 54906.18609886633,
+      "ganancia_neta_verdadera": 52506.75958427437
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.1,
+      "contactados": 852,
+      "ganancia_neta_estimada": 51269.37947775112,
+      "ganancia_neta_verdadera": 49041.13048599777
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.12,
+      "contactados": 815,
+      "ganancia_neta_estimada": 47906.56800146555,
+      "ganancia_neta_verdadera": 45869.09341421177
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.08,
+      "contactados": 430,
+      "ganancia_neta_estimada": 29378.18971136379,
+      "ganancia_neta_verdadera": 28141.393196257173
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.1,
+      "contactados": 397,
+      "ganancia_neta_estimada": 27088.96786060679,
+      "ganancia_neta_verdadera": 25960.54722960388
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.12,
+      "contactados": 368,
+      "ganancia_neta_estimada": 25017.243161693506,
+      "ganancia_neta_verdadera": 23927.56680784798
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.08,
+      "contactados": 107,
+      "ganancia_neta_estimada": 11627.030748958481,
+      "ganancia_neta_verdadera": 11105.97129040515
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.1,
+      "contactados": 99,
+      "ganancia_neta_estimada": 10688.191362465182,
+      "ganancia_neta_verdadera": 10217.797125976642
+    },
+    {
+      "efectividad": 0.3,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.12,
+      "contactados": 93,
+      "ganancia_neta_estimada": 9839.338344412088,
+      "ganancia_neta_verdadera": 9449.828532081996
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.08,
+      "contactados": 1302,
+      "ganancia_neta_estimada": 103763.0839661817,
+      "ganancia_neta_verdadera": 98989.07643580262
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.1,
+      "contactados": 1256,
+      "ganancia_neta_estimada": 97719.46738693267,
+      "ganancia_neta_verdadera": 93221.78006448495
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 80.0,
+      "tasa_anual": 0.12,
+      "contactados": 1216,
+      "ganancia_neta_estimada": 92096.52659758591,
+      "ganancia_neta_verdadera": 87879.94844225762
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.08,
+      "contactados": 753,
+      "ganancia_neta_estimada": 63472.8721513401,
+      "ganancia_neta_verdadera": 60591.10805432533
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.1,
+      "contactados": 718,
+      "ganancia_neta_estimada": 59043.26744088382,
+      "ganancia_neta_verdadera": 56421.40906612124
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 120.0,
+      "tasa_anual": 0.12,
+      "contactados": 687,
+      "ganancia_neta_estimada": 54965.66963967359,
+      "ganancia_neta_verdadera": 52540.5968941828
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.08,
+      "contactados": 236,
+      "ganancia_neta_estimada": 26756.450830774054,
+      "ganancia_neta_verdadera": 25569.40809787808
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.1,
+      "contactados": 221,
+      "ganancia_neta_estimada": 24654.759905113224,
+      "ganancia_neta_verdadera": 23539.26600026641
+    },
+    {
+      "efectividad": 0.4,
+      "costo_contacto": 200.0,
+      "tasa_anual": 0.12,
+      "contactados": 204,
+      "ganancia_neta_estimada": 22749.46103312596,
+      "ganancia_neta_verdadera": 21735.322888430666
+    }
+  ],
+  "supuestos": {
+    "tasa_anual": 0.1,
+    "horizonte_meses": 36,
+    "costo_contacto": 120.0,
+    "efectividad": 0.3,
+    "ventana_meses": 12
+  }
+}

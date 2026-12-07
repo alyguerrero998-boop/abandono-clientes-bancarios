@@ -1,0 +1,31 @@
+modelo,,grupo,p_media,y_media,n
+Weibull (riesgos proporcionales),0,0,0.0329,0.0194,206
+Weibull (riesgos proporcionales),1,1,0.0454,0.0485,206
+Weibull (riesgos proporcionales),2,2,0.0546,0.0485,206
+Weibull (riesgos proporcionales),3,3,0.0646,0.0194,206
+Weibull (riesgos proporcionales),4,4,0.0771,0.0631,206
+Weibull (riesgos proporcionales),5,5,0.0924,0.0825,206
+Weibull (riesgos proporcionales),6,6,0.117,0.1408,206
+Weibull (riesgos proporcionales),7,7,0.1462,0.1311,206
+Weibull (riesgos proporcionales),8,8,0.1843,0.1214,206
+Weibull (riesgos proporcionales),9,9,0.2607,0.2427,206
+Regresión logística,0,0,0.036,0.0194,206
+Regresión logística,1,1,0.0492,0.0534,206
+Regresión logística,2,2,0.0597,0.0388,206
+Regresión logística,3,3,0.0698,0.0291,206
+Regresión logística,4,4,0.0816,0.0583,206
+Regresión logística,5,5,0.0976,0.1117,206
+Regresión logística,6,6,0.1219,0.1214,206
+Regresión logística,7,7,0.152,0.1408,206
+Regresión logística,8,8,0.1836,0.1068,206
+Regresión logística,9,9,0.2464,0.2379,206
+Gradient boosting,0,0,0.0439,0.0146,206
+Gradient boosting,1,1,0.0566,0.0437,206
+Gradient boosting,2,2,0.0653,0.0583,206
+Gradient boosting,3,3,0.074,0.0437,206
+Gradient boosting,4,4,0.0851,0.0874,206
+Gradient boosting,5,5,0.1004,0.0437,206
+Gradient boosting,6,6,0.1228,0.1019,206
+Gradient boosting,7,7,0.1462,0.1311,206
+Gradient boosting,8,8,0.1694,0.1699,206
+Gradient boosting,9,9,0.2232,0.2233,206

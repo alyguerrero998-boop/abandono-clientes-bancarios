@@ -1,0 +1,8 @@
+politica,contactados,ganancia_neta_estimada,ganancia_neta_verdadera
+No contactar a nadie,0,0.0,0.0
+Contactar a todos,2060,-64998.39,-70202.31
+20 % de mayor riesgo (logistica),412,-1826.07,-1722.06
+20 % de mayor riesgo (gradient boosting),412,2050.18,2136.18
+20 % de mayor riesgo (Weibull),412,963.72,836.86
+Ganancia esperada positiva (Weibull),397,27088.97,25960.55
+Referencia: ganancia positiva con parametros verdaderos,380,26816.43,26207.33

@@ -1,0 +1,5 @@
+modelo,AUC,AUC_IC95_inf,AUC_IC95_sup,PR_AUC,Brier,Lift_decil_superior
+Weibull (riesgos proporcionales),0.7045,0.6663,0.7433,0.2205,0.0791,2.6455
+Regresión logística,0.696,0.66,0.7332,0.2101,0.0798,2.5926
+Gradient boosting,0.697,0.659,0.7333,0.1922,0.0798,2.4339
+Referencia: parámetros verdaderos,0.7046,0.6628,0.7416,0.2089,0.0792,2.8571
