@@ -28,7 +28,7 @@ La última fila es la conclusión práctica: ordenar por riesgo no basta, porque
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo) está en [`docs/Trabajo del Proyecto 1 Abandono de clientes bancarios.pdf`](docs/Trabajo del Proyecto 1 Abandono de clientes bancarios.pdf). La misma versión en Word está en `docs/Trabajo del Proyecto 1 Abandono de clientes bancarios.docx`.
+El fundamento (por qué, para qué y cómo) está en [`docs/Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.pdf`](docs/Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.pdf). La misma versión en Word está en `docs/Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.docx`.
 
 ## Estructura del repositorio
 
