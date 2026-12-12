@@ -6,7 +6,7 @@ Produce:
     data/parametros_simulacion.json    parametros verdaderos del simulador
 
 Los datos son sinteticos. Los tiempos de abandono se generan con un modelo
-Weibull de riesgos proporcionales (ver docs/documento_teorico.pdf, seccion 4).
+Weibull de riesgos proporcionales (ver el documento teorico en docs/, seccion 4).
 Con la misma semilla el archivo resultante es siempre identico.
 
 Uso (desde la raiz del repositorio):

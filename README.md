@@ -28,7 +28,8 @@ La última fila es la conclusión práctica: ordenar por riesgo no basta, porque
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo) está en una versión en Word que le pasé en el correo que le envié
+El fundamento (por qué, para qué y cómo) está en [`docs/Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.pdf`](docs/Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.pdf). La misma versión en Word está en `docs/Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.docx`.
+
 ## Estructura del repositorio
 
 ```
@@ -39,8 +40,8 @@ abandono-clientes-bancarios/
 │   ├── clientes_bancarios.csv         base simulada, una fila por cliente
 │   └── parametros_simulacion.json     parámetros verdaderos del simulador
 ├── docs/
-│   ├── documento_teorico.pdf
-│   └── documento_teorico.docx
+│   ├── Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.pdf
+│   └── Trabajo_del_Proyecto_1_Abandono_de_clientes_bancarios.docx
 ├── src/
 │   ├── generar_datos.py               genera la base (semilla fija)
 │   └── analisis.py                    tabla de vida, modelos, valor presente
