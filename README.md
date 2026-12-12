@@ -28,8 +28,7 @@ La última fila es la conclusión práctica: ordenar por riesgo no basta, porque
 
 ## Documentación teórica
 
-El fundamento (por qué, para qué y cómo) está en [`docs/documento_teorico.pdf`](docs/documento_teorico.pdf). La misma versión en Word está en `docs/documento_teorico.docx`.
-
+El fundamento (por qué, para qué y cómo) está en una versión en Word que le pasé en el correo que le envié
 ## Estructura del repositorio
 
 ```
